@@ -14,7 +14,7 @@ They both contain fixes for recently reported security vulnerabilities.
 - Fix remote content blocking bypass via CSS comments in SVG FuncIRI attributes, reported by kleju13.
 - Fix CSS-scoping bypass via a direct access to CSS proxy and multiple style links, reported by Wahab "NeoX" Khadir.
 - Fix response disclosure in the CSS proxy using leading whitespace/BOM, reported by Mohamed Elgzouli.
-- Fix namespace-prefixed attribute bypass of the washtml attribute allowlist (PHP < 8.4), reported by nakko.
+- Fix namespace-prefixed attribute bypass of the washtml attribute allowlist, reported by nakko.
 - Fix (again) bug where insecure attachment content (PDF/PostScript/SVG) was passed to ImageMagick, reported by korosuke587.
 - Fix sieve script injection via a comparator name, reported by Lee.
 - Fix DoS via uncapped MAPI multi-value loop in rcube_tnef_decoder, reported by Sourabh Singh.
